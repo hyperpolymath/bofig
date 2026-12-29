@@ -21,7 +21,7 @@ permissions:
 
 jobs:
   elixir-ci:
-    uses: hyperpolymath/standards/.github/workflows/elixir-ci-reusable.yml@d7b85cac57eb16edf51508d6f30806e86d63c9d3
+    uses: metadatastician/standards/.github/workflows/elixir-ci-reusable.yml@4c4951a37b35d1b85ef854371c53e33df302bca8
     with:
       otp-version: "27.3.4.17"
       elixir-version: "1.18.2"
